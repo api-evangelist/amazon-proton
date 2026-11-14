@@ -5,10 +5,16 @@ artifacts:
   agentic-access/amazon-proton-agentic-access.yml:
     method: generated
     evidence: declared in the artifact
+  ai-preferences/amazon-proton-ai-preferences.yml:
+    method: harvested
+    evidence: declared in the artifact
   authentication/amazon-proton-authentication.yml:
     method: derived
     evidence: declared in the artifact
   capabilities/amazon-proton-capability-edges.yml:
+    method: unknown
+    evidence: no authorship recorded
+  certification/status.yml:
     method: unknown
     evidence: no authorship recorded
   collections/amazon-proton-x-amz-target-awsproton20200720-acceptenvironmentaccountconnection-api.opencollection.json:
@@ -515,6 +521,21 @@ artifacts:
   collections/amazon-proton-x-amz-target-awsproton20200720-updatetemplatesyncconfig-api.postman_collection.json:
     method: unknown
     evidence: no authorship recorded
+  compliance/amazon-proton-compliance.yml:
+    method: harvested
+    evidence: declared in the artifact
+  conformance/amazon-proton-conformance.yml:
+    method: derived
+    evidence: declared in the artifact
+  data-model/amazon-proton-data-model.yml:
+    method: derived
+    evidence: declared in the artifact
+  eligibility/amazon-proton-eligibility.yml:
+    method: harvested
+    evidence: declared in the artifact
+  errors/amazon-proton-problem-types.yml:
+    method: derived
+    evidence: declared in the artifact
   examples/amazon-proton-cancel-service-instance-deployment-input-example.json:
     method: unknown
     evidence: no authorship recorded
@@ -740,6 +761,9 @@ artifacts:
   front-door-ai/2026-09-17.yml:
     method: unknown
     evidence: no authorship recorded
+  hosts/amazon-proton-hosts.yml:
+    method: derived
+    evidence: declared in the artifact
   integrations/_index.yml:
     method: generated
     evidence: carries an API Evangelist house phrase
@@ -884,6 +908,12 @@ artifacts:
   json-schema/amazon-proton-delete-component-output-schema.json:
     method: unknown
     evidence: no authorship recorded
+  json-schema/amazon-proton-delete-deployment-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-proton-delete-deployment-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
   json-schema/amazon-proton-delete-environment-account-connection-input-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -990,6 +1020,12 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-proton-get-component-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-proton-get-deployment-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-proton-get-deployment-output-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-proton-get-environment-account-connection-input-schema.json:
@@ -1101,6 +1137,12 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-proton-list-components-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-proton-list-deployments-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-proton-list-deployments-output-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-proton-list-environment-account-connections-input-schema.json:
@@ -2132,7 +2174,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -2201,6 +2243,21 @@ artifacts:
   kin/score-2026-11-02T082323.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-06T143934.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  lifecycle/amazon-proton-lifecycle.yml:
+    method: searched
+    evidence: declared in the artifact
+  llms/amazon-proton-llms-provenance.yml:
+    method: unknown
+    evidence: no authorship recorded
+  llms/amazon-proton-llms.txt:
+    method: unknown
+    evidence: no authorship recorded
+  mcp/amazon-proton-mcp.yml:
+    method: derived
+    evidence: declared in the artifact
   openapi/_original/amazon-proton-openapi-original.yaml:
     method: harvested
     evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
@@ -2211,6 +2268,9 @@ artifacts:
   openapi/amazon-proton-deployment-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
+  patterns/amazon-proton-patterns.yml:
+    method: derived
+    evidence: declared in the artifact
   plans/amazon-proton-plans-pricing.yml:
     method: searched
     evidence: declared in the artifact
@@ -2466,10 +2526,16 @@ artifacts:
   postman/amazon-proton-x-amz-target-awsproton20200720-updatetemplatesyncconfig-api.postman_collection.json:
     method: unknown
     evidence: no authorship recorded
+  privacy/amazon-proton-privacy-policy.yml:
+    method: harvested
+    evidence: declared in the artifact
   rate-limits/amazon-proton-rate-limits.yml:
     method: generated
     evidence: declared in the artifact
   rules/amazon-proton-jsonschema-spectral-rules.yml:
+    method: generated
+    evidence: declared in the artifact
+  rules/amazon-proton-rules.yml:
     method: generated
     evidence: declared in the artifact
   rules/amazon-proton-spectral-rules.yml:
@@ -2488,8 +2554,27 @@ artifacts:
     method: generated
     evidence: declared in the artifact
   smithy/proton-2020-07-20.json:
+    method: harvested
+    evidence: byte-identical to https://raw.githubusercontent.com/aws/api-models-aws/5ff5b20d1c425dffd72b38b9a8019ef65824f4fe/models/proton/service/2020-07-20/proton-2020-07-20.json
+      (sha256 97e381a75da5, fetched 2026-11-11T11:40:55+00:00)
+  terms/amazon-proton-terms-of-service.yml:
+    method: harvested
+    evidence: declared in the artifact
+  vendors/amazon-proton-vendors.yml:
     method: unknown
     evidence: no authorship recorded
   vocabulary/amazon-proton-vocabulary.yaml:
+    method: unknown
+    evidence: no authorship recorded
+  vocabulary/amazon-proton-vocabulary.yml:
+    method: derived
+    evidence: declared in the artifact
+  well-known/amazon-proton-midway-auth-openid-configuration.json:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/amazon-proton-security.txt:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/amazon-proton-well-known.yml:
     method: unknown
     evidence: no authorship recorded

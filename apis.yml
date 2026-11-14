@@ -1,10 +1,13 @@
 name: Amazon Proton
-description: AWS Proton is a managed service for platform engineers that helps them publish standardized
-  container and serverless application templates to empower developers. It provides automated infrastructure
-  provisioning and manages deployment pipelines for all your applications, enabling self-service developer
-  workflows with platform-team guardrails.
+
+description: AWS Proton is a managed service for platform engineers that helps them publish standardized container and serverless application
+  templates to empower developers. It provides automated infrastructure provisioning and manages deployment pipelines for all your applications,
+  enabling self-service developer workflows with platform-team guardrails.
+
 url: https://raw.githubusercontent.com/api-evangelist/amazon-proton/refs/heads/main/apis.yml
+
 type: Index
+
 deliveryModel:
   model: saas
   open_source: false
@@ -17,7 +20,9 @@ deliveryModel:
   - pricing
   generated: '2026-08-28'
   method: derived
+
 specificationVersion: '0.23'
+
 accessModel:
   pricing: unknown
   onboarding: unknown
@@ -30,9 +35,10 @@ accessModel:
   - plans
   - authentication
   - security
-  generated: '2026-11-06'
+  generated: '2026-11-13'
   method: derived
 image: https://a0.awsstatic.com/libra-css/images/logos/aws_logo_smile_1200x630.png
+
 tags:
 - Amazon Web Services
 - DevOps
@@ -53,42 +59,55 @@ tags_raw:
 - Self-Service
 - CI/CD
 - Developer Tools
+
 created: '2026-03-16'
+
 modified: '2026-09-16'
-apis:
-- aid: amazon-proton:amazon-proton-aws-proton-api
-  name: Amazon Proton AWS Proton API
-  description: The AWS Proton API from Amazon Proton — 84 operation(s) for aws proton.
-  humanURL: https://aws.amazon.com/proton/
-  baseURL: https://proton.amazonaws.com
-  tags:
-  - AWS Proton
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-proton-aws-proton-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/proton/latest/APIReference/Welcome.html
-  - type: GettingStarted
-    url: https://aws.amazon.com/proton/getting-started/
-  - type: Pricing
-    url: https://aws.amazon.com/proton/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/proton/faqs/
-  - type: Authentication
-    url: https://docs.aws.amazon.com/general/latest/gr/signature-version-4.html
-  - type: RateLimits
-    url: https://docs.aws.amazon.com/proton/latest/userguide/ag-limits.html
-- aid: amazon-proton:amazon-proton-deployment-api
-  name: Amazon Proton Proton Deployment API
-  description: The Proton Deployment API from Amazon Proton — 3 operation(s) for proton deployment.
-  humanURL: https://aws.amazon.com/proton/
-  baseURL: https://proton.amazonaws.com
-  tags:
-  - Proton Deployment
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-proton-deployment-api-openapi.yml
+
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+  url: https://apievangelist.com
+
 common:
+- type: Spectral
+  url: rules/amazon-proton-spectral-rules.yml
+- type: Spectral
+  url: rules/amazon-proton-rules.yml
+- type: Spectral
+  url: rules/amazon-proton-jsonschema-spectral-rules.yml
+- type: Vocabulary
+  url: vocabulary/amazon-proton-vocabulary.yml
+- type: DataModel
+  url: data-model/amazon-proton-data-model.yml
+- type: Compliance
+  url: https://aws.amazon.com/compliance/
+- type: Deprecation
+  url: https://docs.aws.amazon.com/proton/latest/userguide/proton-end-of-support.html
+- type: Lifecycle
+  url: lifecycle/amazon-proton-lifecycle.yml
+- type: ErrorCatalog
+  url: errors/amazon-proton-problem-types.yml
+- type: Conformance
+  url: conformance/amazon-proton-conformance.yml
+- type: LLMsTxt
+  url: llms/amazon-proton-llms.txt
+- type: SecurityTxt
+  url: well-known/amazon-proton-security.txt
+- type: WellKnown
+  url: well-known/amazon-proton-well-known.yml
+- type: Hosts
+  url: hosts/amazon-proton-hosts.yml
+- type: Vendors
+  url: vendors/amazon-proton-vendors.yml
+- type: SignUp
+  url: https://signin.aws.amazon.com/signup?request_type=builderId
+- type: Security
+  url: https://aws.amazon.com/security/?nc2=h_dsc_aa_sec
+- type: Newsroom
+  url: https://aws.amazon.com/media/?nc2=h_sol_ind_med
+- type: GettingStarted
+  url: https://developer.amazon.com/frustration-free-setup
 - type: Plans
   url: plans/amazon-proton-plans-pricing.yml
 - type: RateLimits
@@ -139,14 +158,11 @@ common:
 - type: Features
   data:
   - name: Environment Templates
-    description: Create standardized environment templates with infrastructure-as-code definitions for
-      platform engineers to publish.
+    description: Create standardized environment templates with infrastructure-as-code definitions for platform engineers to publish.
   - name: Service Templates
-    description: Define reusable service templates that developers can use for self-service application
-      deployments.
+    description: Define reusable service templates that developers can use for self-service application deployments.
   - name: Automated Provisioning
-    description: Automatically provision and manage infrastructure for environments and services using
-      CloudFormation or Terraform.
+    description: Automatically provision and manage infrastructure for environments and services using CloudFormation or Terraform.
   - name: CI/CD Pipeline Management
     description: Manage deployment pipelines for services with automatic updates when templates change.
   - name: Template Versioning
@@ -154,18 +170,15 @@ common:
   - name: Components
     description: Create infrastructure components that can be shared across services and environments.
   - name: Repository Connections
-    description: Connect to GitHub and Bitbucket repositories for template source and service pipeline
-      definitions.
+    description: Connect to GitHub and Bitbucket repositories for template source and service pipeline definitions.
   - name: Drift Detection
     description: Detect and remediate configuration drift in deployed environments and services.
 - type: UseCases
   data:
   - name: Developer Self-Service
-    description: Enable developers to deploy containerized and serverless applications without deep infrastructure
-      knowledge.
+    description: Enable developers to deploy containerized and serverless applications without deep infrastructure knowledge.
   - name: Platform Standardization
-    description: Enforce organizational standards for infrastructure, security, and compliance through
-      templates.
+    description: Enforce organizational standards for infrastructure, security, and compliance through templates.
   - name: Multi-Account Deployment
     description: Deploy standardized environments and services across multiple AWS accounts.
   - name: Microservices Orchestration
@@ -181,8 +194,7 @@ common:
   - name: AWS CodePipeline
     description: Automatically create CI/CD pipelines for services using CodePipeline.
   - name: GitHub
-    description: Connect GitHub repositories as sources for environment templates and service pipeline
-      definitions.
+    description: Connect GitHub repositories as sources for environment templates and service pipeline definitions.
   - name: AWS CodeCommit
     description: Use CodeCommit repositories for template and configuration management.
 - type: JSONLD
@@ -1255,6 +1267,75 @@ common:
   url: examples/amazon-proton-update-service-template-version-input-example.json
 - type: Integrations
   url: https://aws.amazon.com/partners/
+- type: UsageTerms
+  url: terms/amazon-proton-terms-of-service.yml
+- type: DataProcessing
+  url: privacy/amazon-proton-privacy-policy.yml
+- type: Attestations
+  url: compliance/amazon-proton-compliance.yml
+- type: Eligibility
+  url: eligibility/amazon-proton-eligibility.yml
+- type: AIPreferences
+  url: ai-preferences/amazon-proton-ai-preferences.yml
+
+apis:
+- aid: amazon-proton:amazon-proton-aws-proton-api
+  name: Amazon Proton AWS Proton API
+  description: The AWS Proton API from Amazon Proton — 84 operation(s) for aws proton.
+  humanURL: https://aws.amazon.com/proton/
+  baseURL: https://proton.amazonaws.com
+  tags:
+  - AWS Proton
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-proton-aws-proton-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/proton/latest/APIReference/Welcome.html
+  - type: GettingStarted
+    url: https://aws.amazon.com/proton/getting-started/
+  - type: Pricing
+    url: https://aws.amazon.com/proton/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/proton/faqs/
+  - type: Authentication
+    url: https://docs.aws.amazon.com/general/latest/gr/signature-version-4.html
+  - type: RateLimits
+    url: https://docs.aws.amazon.com/proton/latest/userguide/ag-limits.html
+  - type: JSONSchema
+    url: json-schema/amazon-proton-create-environment-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-proton-update-environment-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-proton-create-environment-account-connection-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-proton-create-component-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-proton-update-component-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-proton-create-service-input-schema.json
+- aid: amazon-proton:amazon-proton-deployment-api
+  name: Amazon Proton Proton Deployment API
+  description: The Proton Deployment API from Amazon Proton — 3 operation(s) for proton deployment.
+  humanURL: https://aws.amazon.com/proton/
+  baseURL: https://proton.amazonaws.com
+  tags:
+  - Proton Deployment
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-proton-deployment-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-proton-list-deployments-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-proton-get-deployment-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-proton-list-deployments-output-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-proton-delete-deployment-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-proton-delete-deployment-output-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-proton-get-deployment-output-schema.json
+
 integrations:
 - name: Partner Programs
 - name: Resources
@@ -1264,10 +1345,14 @@ integrations:
 - name: AWS Partner Central
 - name: Partner Paths
 - name: co-sell with AWS
-maintainers:
-- FN: Kin Lane
-  email: kin@apievangelist.com
-  url: https://apievangelist.com
+
 include: []
+
 x-parent: amazon-web-services
+
 x-relationship: product
+x-enrichment:
+  date: '2026-11-11'
+  status: enriched
+  artifacts_added: 12
+  pass: local-v6
