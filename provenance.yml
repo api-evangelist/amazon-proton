@@ -2550,9 +2550,6 @@ artifacts:
   security/amazon-proton-vulnerability-disclosure.yml:
     method: searched
     evidence: declared in the artifact
-  sla/amazon-proton-sla.yml:
-    method: generated
-    evidence: declared in the artifact
   smithy/proton-2020-07-20.json:
     method: harvested
     evidence: byte-identical to https://raw.githubusercontent.com/aws/api-models-aws/5ff5b20d1c425dffd72b38b9a8019ef65824f4fe/models/proton/service/2020-07-20/proton-2020-07-20.json
