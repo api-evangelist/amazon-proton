@@ -2250,11 +2250,11 @@ artifacts:
     method: searched
     evidence: declared in the artifact
   llms/amazon-proton-llms-provenance.yml:
-    method: unknown
-    evidence: no authorship recorded
+    method: searched
+    evidence: 'derive-llms-provenance.py: harvested'
   llms/amazon-proton-llms.txt:
-    method: unknown
-    evidence: no authorship recorded
+    method: searched
+    evidence: 'derive-llms-provenance.py: harvested'
   mcp/amazon-proton-mcp.yml:
     method: derived
     evidence: declared in the artifact
@@ -2268,6 +2268,9 @@ artifacts:
   openapi/amazon-proton-deployment-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
+  overlays/amazon-proton-deployment-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   patterns/amazon-proton-patterns.yml:
     method: derived
     evidence: declared in the artifact
